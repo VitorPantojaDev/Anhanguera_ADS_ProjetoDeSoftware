@@ -51,4 +51,4 @@ git log --oneline
 
 **Vitor A Pantoja** - [@VitorPantojaDev](https://github.com/VitorPantojaDev)
 Estudante de Análise e Desenvolvimento de Sistemas - Anhanguera
-Atualizado em: [DATA E HORA DA ALTERAÇÃO]
+Atualizado em: 08/12/2026
