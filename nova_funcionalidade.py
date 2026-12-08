@@ -1,0 +1,1 @@
+# Arquivo criado durante a prática para demonstrar a inclusão de um novo arquivo no repositório
